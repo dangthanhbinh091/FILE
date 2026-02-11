@@ -1,0 +1,4 @@
+const CONFIG = {
+    TG_TOKEN: "8404206801:AAGI3l4-yujZGaj4caxy80GQO4B721ppYj8",
+    CHAT_ID: "8426209328"
+};

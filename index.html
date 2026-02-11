@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" id="viewportMeta" content="width=device-width, initial-scale=1.0">
+    <title>PROFILE CARD</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS riêng -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+
+    <div class="profile-card">
+        <div class="header">
+            <img src="https://i.postimg.cc/4ND11zpn/IMG-8331.jpg" alt="Avatar" class="avatar">
+        </div>
+
+        <div class="info">
+            <h1>DTB💻</h1>
+            <div class="job"><span class="typing">Đặng Thanh Bình </span></div>
+            <p class="bio">Đam mê xây dựng các ứng dụng web tối ưu và trải nghiệm người dùng tuyệt vời.</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item"><b>120+</b><span>Dự án</span></div>
+            <div class="stat-item"><b>12K</b><span>Người theo dõi</span></div>
+            <div class="stat-item"><b>500+</b><span>Đánh giá</span></div>
+        </div>
+
+        <div class="tab-buttons">
+            <button class="tab-btn active" data-tab="social">Mạng xã hội</button>
+            <button class="tab-btn" data-tab="bank">Ngân hàng</button>
+        </div>
+
+        <div class="contact-section">
+            <div id="social" class="contact-content active">
+                <div class="social">
+                    <a href="https://www.facebook.com/angbinh.105888" target="_blank">
+                        <i class="fab fa-facebook-f"></i> Facebook
+                    </a>
+                    <a href="https://github.com/dangthanhbinh091" target="_blank">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="https://www.youtube.com/@dang36716" target="_blank">
+                        <i class="fab fa-youtube"></i> YouTube
+                    </a>
+                    <a href="https://t.me/Shadowrocket2411" target="_blank">
+                        <i class="fab fa-telegram"></i> Telegram
+                    </a>
+                    <a href="https://www.tiktok.com/@dngbinh27?_r=1&_t=ZS-93pD1xNTn5p" target="_blank">
+                        <i class="fab fa-tiktok"></i> TikTok
+                    </a>
+                    <a href="https://beacons.ai/sweep207" target="_blank">
+                        <i class="fas fa-globe"></i> Website
+                    </a>
+                    <a href="https://zalo.me/0915784491" target="_blank">
+                        <i class="fas fa-comment"></i> Zalo
+                    </a>
+                    <a href="mailto:dang36716@gmail.com">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+   
+                </div>
+            </div>
+
+            <div id="bank" class="contact-content">
+                <div class="bank-list">
+                    <div class="bank-item">
+    <div class="bank-header">
+        <img src="https://i.postimg.cc/435Rz4HC/IMG-8328.png" alt="Zalopay Logo" class="bank-logo">
+        <div class="bank-name">Zalopay</div>
+    </div>
+    
+    <div class="bank-info">
+        <span>99ZP25244M27629997</span>
+        <button class="copy-btn" onclick="copyToClipboard('99ZP25244M27629997')">Sao chép</button>
+    </div>
+    
+    <div class="owner-name">CHỦ TK: DANG THANH BINH</div>
+
+<div class="qr-wrapper">
+    <a href="./Zalopay.html">
+        <button class="qr-btn-blue">QR</button>
+    </a>
+</div>
+</div>
+
+
+                        <div class="bank-item">
+                        <div class="bank-header">
+                            <img src="https://i.postimg.cc/zGPJBz5C/MB_Bank.png" alt="MB Bank Logo" class="bank-logo">
+                            <div class="bank-name">MB Bank</div>
+                        </div>
+                        <div class="bank-info">
+                            <span>0877861291</span>
+                            <button class="copy-btn" onclick="copyToClipboard('0877861291')">Sao chép</button>
+                        </div>
+                        <div class="owner-name">Chủ TK: DANG THANH BINH</div>
+                        <div class="qr-wrapper">
+                            <a href="./mbbank.html">
+                            <button class="qr-btn-blue">QR</button>
+                            </a>
+                        </div>
+
+
+                    </div>
+                    <div class="bank-item">
+                        <div class="bank-header">
+                            <img src="https://i.postimg.cc/85MhdN8V/IMG-8250.png" alt="MoMo Logo" class="bank-logo">
+                            <div class="bank-name">MoMo</div>
+                        </div>
+                        <div class="bank-info">
+                            <span>0915784491</span>
+                            <button class="copy-btn" onclick="copyToClipboard('0915784491')">Sao chép</button>
+                        </div>
+                        <div class="owner-name">Chủ TK: DANG THANH BINH</div>
+                        <div class="qr-wrapper">
+    <a href="./MoMo.html">
+        <button class="qr-btn-blue">QR</button>
+    </a>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="cookie-box">
+        <i class="fas fa-cookie-bite" style="font-size: 28px; color: #fbbf24; margin-bottom: 10px;"></i>
+        <h3>Chính sách Cookies</h3>
+        <p style="font-size: 14px; color: var(--text-secondary);">Chúng tôi sử dụng cookies để cá nhân hóa.</p>
+        <button class="cookie-btn" onclick="acceptCookies()">Chấp nhận tất cả</button>
+    </div>
+
+    <!-- JavaScript riêng -->
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
